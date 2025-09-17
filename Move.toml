@@ -1,0 +1,15 @@
+[package]
+name = "HelloWorld"
+version = "1.0.0"
+authors = []
+
+[addresses]
+SendMessage="0x3a6158aab95ea1db36d99f3e62c44d00608ba2b9ceb6223e5ae3f0b5021cccf9"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
